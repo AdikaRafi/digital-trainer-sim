@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="4-Stage Simulation Engine Architecture: Board UI to Union-Find Netlist to Combinational Pre-Settle and Sequential Edge Engine to Indicators">
+  <title>EDTRONICS Digital Trainer Simulator Architecture</title>
+  <rect x="0" y="0" width="1200" height="280" rx="16" fill="#0f172a"/>
+  <text x="36" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#94a3b8" letter-spacing="1.2">ARCHITECTURE • DETERMINISTIC 4-STATE SIMULATION LOOP</text>
+
+  <!-- Stage 1 -->
+  <rect x="36" y="76" width="250" height="168" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="56" y="112" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="22" font-weight="800" fill="#38bdf8">1. Board UI</text>
+  <text x="56" y="144" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" fill="#e2e8f0">Interactive SVG Canvas</text>
+  <text x="56" y="172" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" fill="#94a3b8">• Switches S0–S7</text>
+  <text x="56" y="198" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" fill="#94a3b8">• Clock, Pulser, Power</text>
+  <text x="56" y="224" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" fill="#94a3b8">• Bezier Patch Cords</text>
+
+  <!-- Arrow 1->2 -->
+  <path d="M 290 160 L 324 160" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="322,150 338,160 322,170" fill="#64748b"/>
+
+  <!-- Stage 2 -->
+  <rect x="342" y="76" width="250" height="168" rx="12" fill="#1e293b" stroke="#a855f7" stroke-width="2"/>
+  <text x="362" y="112" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="22" font-weight="800" fill="#c084fc">2. Netlist Graph</text>
+  <text x="362" y="144" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" fill="#e2e8f0">Union-Find Resolver</text>
+  <text x="362" y="172" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" fill="#94a3b8">• Merges wired pins</text>
+  <text x="362" y="198" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" fill="#94a3b8">• 0 / 1 / Z / X states</text>
+  <text x="362" y="224" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" fill="#f87171">• Short-circuit guard</text>
+
+  <!-- Arrow 2->3 -->
+  <path d="M 596 160 L 630 160" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="628,150 644,160 628,170" fill="#64748b"/>
+
+  <!-- Stage 3 -->
+  <rect x="648" y="76" width="250" height="168" rx="12" fill="#1e293b" stroke="#facc15" stroke-width="2"/>
+  <text x="668" y="112" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="22" font-weight="800" fill="#facc15">3. Logic Kernel</text>
+  <text x="668" y="144" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" fill="#e2e8f0">2-Phase Delta Cycle</text>
+  <text x="668" y="172" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" fill="#94a3b8">• Combinational pre-settle</text>
+  <text x="668" y="198" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" fill="#94a3b8">• 7474 / 7476 / 74193</text>
+  <text x="668" y="224" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" fill="#94a3b8">• Feedback stabilization</text>
+
+  <!-- Arrow 3->4 -->
+  <path d="M 902 160 L 936 160" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="934,150 950,160 934,170" fill="#64748b"/>
+
+  <!-- Stage 4 -->
+  <rect x="954" y="76" width="210" height="168" rx="12" fill="#1e293b" stroke="#4ade80" stroke-width="2"/>
+  <text x="974" y="112" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="22" font-weight="800" fill="#4ade80">4. Outputs</text>
+  <text x="974" y="144" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" fill="#e2e8f0">Live Board Feedback</text>
+  <text x="974" y="172" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" fill="#94a3b8">• 8x Logic LEDs</text>
+  <text x="974" y="198" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" fill="#94a3b8">• 2x 7-Segment BCD</text>
+  <text x="974" y="224" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" fill="#94a3b8">• Local &amp; JSON Save</text>
+</svg>
